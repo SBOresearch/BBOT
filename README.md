@@ -20,3 +20,7 @@ python traffic/run.py corridor --plan
 Use `--help` with either entry point to list the available experiments.
 
 Traffic inputs and helper code come from [BO4Mob](https://github.com/UMN-Choi-Lab/BO4Mob) and [BO4Mob Data](https://github.com/UMN-Choi-Lab/BO4Mob_data). The upstream license files are included. Basemaps come from the [U.S. Geological Survey's National Map](https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map).
+
+## License
+
+The original BBOT code is licensed under the [MIT License](LICENSE). Third-party code and data remain subject to their respective licenses and notices.
