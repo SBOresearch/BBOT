@@ -1,0 +1,140 @@
+{
+  "manuscript": "BBOT_v20, Section 4.2",
+  "mode": "formal",
+  "cases": {
+    "Ackley-20": [
+      20,
+      -32.768,
+      32.768,
+      0.0
+    ],
+    "Rastrigin-20": [
+      20,
+      -5.12,
+      5.12,
+      0.0
+    ]
+  },
+  "initial_hf": 32,
+  "hf_budget": 672,
+  "batch": 32,
+  "fidelity_slots_per_run": 32,
+  "hf_cost": 1,
+  "lf_cost": 0.1,
+  "optimizer_seeds": [
+    2026112001,
+    2026112002,
+    2026112003,
+    2026112004,
+    2026112005,
+    2026112006,
+    2026112007,
+    2026112008,
+    2026112009,
+    2026112010,
+    2026112011,
+    2026112012,
+    2026112013,
+    2026112014,
+    2026112015,
+    2026112016,
+    2026112017,
+    2026112018,
+    2026112019,
+    2026112020
+  ],
+  "lf_bias_levels": [
+    0.25,
+    1.0
+  ],
+  "hf_only": [
+    "KB",
+    "CL-min",
+    "CL-max",
+    "LP",
+    "Vanilla BO",
+    "Random Search",
+    "SAASBO",
+    "TuRBO-TS"
+  ],
+  "multi_fidelity": [
+    "BBOT"
+  ],
+  "random_search": "independent uniform draws in the normalized box",
+  "saasbo": {
+    "acquisition": "joint qEI",
+    "nuts": {
+      "warmup_steps": 32,
+      "num_samples": 16,
+      "thinning": 16,
+      "max_tree_depth": 6
+    }
+  },
+  "turbo_ts": {
+    "regions": 1,
+    "posterior_sampling": "joint Thompson draws",
+    "candidate_count": "min(5000, max(2000, 200*d))"
+  },
+  "reference": {
+    "n": 2048,
+    "seed": 2401,
+    "by_case": {
+      "Ackley-20": {
+        "hf_sd": 0.25763969023420935,
+        "lf_agreement": {
+          "0.25": {
+            "pearson": 0.9811097322367972,
+            "spearman": 0.9760035316989797,
+            "bias_rmse_in_hf_sd": 0.19701399449818627
+          },
+          "1.0": {
+            "pearson": 0.784414474142516,
+            "spearman": 0.7347152606464055,
+            "bias_rmse_in_hf_sd": 0.7880559779927451
+          }
+        }
+      },
+      "Rastrigin-20": {
+        "hf_sd": 46.298021180126426,
+        "lf_agreement": {
+          "0.25": {
+            "pearson": 0.9810381950103834,
+            "spearman": 0.9792069198349226,
+            "bias_rmse_in_hf_sd": 0.19701399449818632
+          },
+          "1.0": {
+            "pearson": 0.7819563905511779,
+            "spearman": 0.7561242473943228,
+            "bias_rmse_in_hf_sd": 0.7880559779927453
+          }
+        }
+      }
+    }
+  },
+  "blas_threads_per_process": 1,
+  "versions": {
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "torch": "2.8.0+cpu",
+    "botorch": "0.10.0",
+    "gpytorch": "1.11",
+    "linear-operator": "0.5.1",
+    "pyro-ppl": "1.9.1"
+  },
+  "source_sha256": {
+    "gp.py": "99ef464366a16f446b627afb6c3c0616e1b5a99cd14a13c03ebae1ea91b38980",
+    "matern_gp.py": "1a707dd2cd8fb539c5d23c4f1ca8180f66db2f1fd0f7d0a100a4cec26b52c038",
+    "run_experiment.py": "c6af42d56bd8ca9f4278a688a2320ba8ceff44acef82e2d80f11fbfcdf5a6ab3",
+    "solver_utils.py": "01fa1bf76bb3b9a943e96b7054b2ccc4bb926e73e3a26e3f4ca07eb3e054b2fd",
+    "synthetic_baselines.py": "e32c295a9d5641eceb77d7562784f91114312b19c33d201c0b10f239fdd36dea",
+    "synthetic_core.py": "7473c2229c16de7026704b7c62d3de9522529da741beaf1960872776d72d66c2",
+    "table5_botorch_baselines.py": "6319c14e5b06156d562e32b9d2addf9c169cb84a06f4b713a9a5917886430527",
+    "table5_mfmes_cached.py": "0ecb34fe7ea557e1c849357c9821667aadb956ccc68a091d395520972e4555bc",
+    "turbo_lf_core.py": "56073b44ab500c0e6a78804aea52c330fc3ca402a16572a72b5e501cd0ea85ca",
+    "turbo_lf_efficient.py": "75f4abbb93de2f9e8f283282abf5cdd8079cba5c923768a803666f72bfdf03df",
+    "turbo_lf_fullcov_update.py": "9c067bbcea84f626337fc0039f8d6531c61acec60d6c864c829e6bb0e1eca2e8",
+    "watch_progress.py": "d33b911ace07fc354eec04fac0b33cac222d0b627042cac52f80db8b5464c33a"
+  },
+  "original_protocol": "../archive/mfmes_cost_budget/formal_v20/protocol.json",
+  "replacement_result_directory": "../../../BBOT_section4_2_MFMES_matched_counts/results/mfmes_matched"
+}

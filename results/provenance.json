@@ -1,0 +1,62 @@
+{
+  "synthetic_main": {
+    "code_archive": "BBOT_v20_section4_2_server.zip",
+    "results_archive": "BBOT_section4_2_all_results_20261120.zip",
+    "protocol_member": "BBOT_v20_section4_2_server/results/formal_v20/protocol.json",
+    "results_files": 1285,
+    "protocol_hashes_verified": 12
+  },
+  "synthetic_mfmes": {
+    "code_archive": "BBOT_section4_2_MFMES_matched_counts.zip",
+    "results_archive": "BBOT_section4_2_all_results_20261120.zip",
+    "protocol_member": "BBOT_section4_2_MFMES_matched_counts/results/mfmes_matched/protocol.json",
+    "results_files": 325,
+    "protocol_hashes_verified": 12
+  },
+  "synthetic_ablation": {
+    "code_archive": "BBOT_section4_2_PEI_ablation.zip",
+    "results_archive": "BBOT_section4_2_PEI_ablation_results_20261120.zip",
+    "protocol_member": "BBOT_section4_2_PEI_ablation/results/formal/protocol.json",
+    "results_files": 1445,
+    "protocol_hashes_verified": 8
+  },
+  "traffic_corridor": {
+    "code_archive": "BBOT_v29_sections4_3_to_4_5.zip",
+    "results_archive": "BBOT_v29_sections4_3_to_4_5_results_20261122.zip",
+    "protocol_member": "BBOT_v29_sections4_3_to_4_5/results/formal/protocol.json",
+    "results_files": 1321,
+    "protocol_hashes_verified": 33
+  },
+  "traffic_junction": {
+    "code_archive": "BBOT_v29_sections4_3_to_4_5.zip",
+    "results_archive": "BBOT_v29_3junction_main_results_20261125.zip",
+    "protocol_member": "BBOT_v29_3junction_main/results/formal/protocol.json",
+    "results_files": 709,
+    "protocol_hashes_verified": 41
+  },
+  "traffic_lp": {
+    "code_archive": "BBOT_v41_LP_traffic.zip",
+    "results_archive": "BBOT_v41_LP_traffic_results_20261125.zip",
+    "protocol_member": "BBOT_v41_LP_traffic/results/formal/protocol.json",
+    "results_files": 207,
+    "protocol_hashes_verified": 32
+  },
+  "traffic_ablation": {
+    "code_archive": "BBOT_v43_2corridor_ablation.zip",
+    "results_archive": "BBOT_v43_2corridor_ablation_results_20261127.zip",
+    "protocol_member": "BBOT_v43_2corridor_ablation/results/formal/protocol.json",
+    "results_files": 207,
+    "protocol_hashes_verified": 24
+  },
+  "lf_cost_grid": {
+    "code_archive": "BBOT_section4_2_2_LF_grid.zip",
+    "results_archive": "BBOT_section4_2_2_LF_grid_results_20261128.zip",
+    "protocol_member": "BBOT_section4_2_2_LF_grid/results/formal/protocol.json",
+    "results_files": 807,
+    "protocol_hashes_verified": 0
+  },
+  "extended_budget": {
+    "provenance": "Archived 1,024-HF Rastrigin-20 extension",
+    "protocol": "results/extended_budget/protocol.json"
+  }
+}

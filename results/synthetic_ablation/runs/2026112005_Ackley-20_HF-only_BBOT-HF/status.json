@@ -1,0 +1,14 @@
+{
+  "stage": "batch",
+  "step": 20,
+  "hf": 672,
+  "lf": 0,
+  "charged_cost": 672.0,
+  "best_hf": 18.639694008408057,
+  "simple_regret": 18.639694008408057,
+  "active_hf": 160,
+  "trust_region": 0.8,
+  "elapsed_s": 167.2233385000145,
+  "status": "complete",
+  "budget": 672
+}

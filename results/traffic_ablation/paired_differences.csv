@@ -1,0 +1,161 @@
+contrast,seed,difference
+LF with penalty (corrected minus HF),2026112001,-0.043001983517745965
+LF with penalty (corrected minus HF),2026112002,0.022762260432723516
+LF with penalty (corrected minus HF),2026112003,0.016752737985732187
+LF with penalty (corrected minus HF),2026112004,-0.01853331574744905
+LF with penalty (corrected minus HF),2026112005,-0.04225078821762092
+LF with penalty (corrected minus HF),2026112006,-0.017994370843924856
+LF with penalty (corrected minus HF),2026112007,-0.0019070926855977999
+LF with penalty (corrected minus HF),2026112008,-0.0018888562061480443
+LF with penalty (corrected minus HF),2026112009,-0.03737970425062063
+LF with penalty (corrected minus HF),2026112010,0.059968847397367915
+LF with penalty (corrected minus HF),2026112011,0.013734275511486108
+LF with penalty (corrected minus HF),2026112012,-0.06456467475295749
+LF with penalty (corrected minus HF),2026112013,0.015787852326301435
+LF with penalty (corrected minus HF),2026112014,-0.03244266219149629
+LF with penalty (corrected minus HF),2026112015,0.011203299970072411
+LF with penalty (corrected minus HF),2026112016,-0.05621724726178853
+LF with penalty (corrected minus HF),2026112017,0.02407659001190455
+LF with penalty (corrected minus HF),2026112018,0.05471757418381598
+LF with penalty (corrected minus HF),2026112019,-0.07106278253787743
+LF with penalty (corrected minus HF),2026112020,-0.008644763215418884
+LF without penalty (corrected minus HF),2026112001,-0.03623235827010121
+LF without penalty (corrected minus HF),2026112002,-0.059662052146721496
+LF without penalty (corrected minus HF),2026112003,0.02124941620310522
+LF without penalty (corrected minus HF),2026112004,0.025896435279661553
+LF without penalty (corrected minus HF),2026112005,-0.05477921827183216
+LF without penalty (corrected minus HF),2026112006,-0.0638497593557233
+LF without penalty (corrected minus HF),2026112007,-0.004177097174866265
+LF without penalty (corrected minus HF),2026112008,-0.0011336404584002813
+LF without penalty (corrected minus HF),2026112009,-0.00534366578411416
+LF without penalty (corrected minus HF),2026112010,0.013432759782317269
+LF without penalty (corrected minus HF),2026112011,-0.006160712499301044
+LF without penalty (corrected minus HF),2026112012,0.022976217906496538
+LF without penalty (corrected minus HF),2026112013,-0.050221684044479756
+LF without penalty (corrected minus HF),2026112014,-0.005094575588345106
+LF without penalty (corrected minus HF),2026112015,-0.016567879801102928
+LF without penalty (corrected minus HF),2026112016,-0.05934890062663717
+LF without penalty (corrected minus HF),2026112017,-0.00015032309246443276
+LF without penalty (corrected minus HF),2026112018,-0.030852730524709934
+LF without penalty (corrected minus HF),2026112019,0.041734118722707755
+LF without penalty (corrected minus HF),2026112020,-0.034469415339083015
+penalty with HF feedback only,2026112001,-0.0067752909341207285
+penalty with HF feedback only,2026112002,-0.07585103768750423
+penalty with HF feedback only,2026112003,-0.07083890942125701
+penalty with HF feedback only,2026112004,0.022377420767793255
+penalty with HF feedback only,2026112005,-0.057346502621209564
+penalty with HF feedback only,2026112006,-0.04574235285527303
+penalty with HF feedback only,2026112007,-0.025200359267314162
+penalty with HF feedback only,2026112008,-0.06439252656490416
+penalty with HF feedback only,2026112009,-0.003919396023226718
+penalty with HF feedback only,2026112010,-0.07192157594686291
+penalty with HF feedback only,2026112011,-0.05617722326464836
+penalty with HF feedback only,2026112012,0.022915125215560064
+penalty with HF feedback only,2026112013,-0.0680338849260515
+penalty with HF feedback only,2026112014,0.037708817956204316
+penalty with HF feedback only,2026112015,-0.061435327752246666
+penalty with HF feedback only,2026112016,-0.005588099866272553
+penalty with HF feedback only,2026112017,-0.07289676827460778
+penalty with HF feedback only,2026112018,0.004561698675383391
+penalty with HF feedback only,2026112019,0.01911473126461942
+penalty with HF feedback only,2026112020,-0.0873803074595877
+penalty with corrected LF,2026112001,-0.013544916181765482
+penalty with corrected LF,2026112002,0.006573274891940782
+penalty with corrected LF,2026112003,-0.07533558763863005
+penalty with corrected LF,2026112004,-0.022052330259317347
+penalty with corrected LF,2026112005,-0.044818072566998324
+penalty with corrected LF,2026112006,0.00011303565652541481
+penalty with corrected LF,2026112007,-0.022930354778045697
+penalty with corrected LF,2026112008,-0.06514774231265191
+penalty with corrected LF,2026112009,-0.035955434489733186
+penalty with corrected LF,2026112010,-0.025385488331812256
+penalty with corrected LF,2026112011,-0.036282235253861206
+penalty with corrected LF,2026112012,-0.06462576744389398
+penalty with corrected LF,2026112013,-0.002024348555270311
+penalty with corrected LF,2026112014,0.010360731353053133
+penalty with corrected LF,2026112015,-0.03366414798107133
+penalty with corrected LF,2026112016,-0.0024564465014239104
+penalty with corrected LF,2026112017,-0.0486698551702388
+penalty with corrected LF,2026112018,0.09013200338390931
+penalty with corrected LF,2026112019,-0.09368216999596576
+penalty with corrected LF,2026112020,-0.061555655335923574
+LF x penalty interaction,2026112001,-0.006769625247644753
+LF x penalty interaction,2026112002,0.08242431257944502
+LF x penalty interaction,2026112003,-0.00449667821737304
+LF x penalty interaction,2026112004,-0.04442975102711061
+LF x penalty interaction,2026112005,0.012528430054211226
+LF x penalty interaction,2026112006,0.04585538851179845
+LF x penalty interaction,2026112007,0.002270004489268465
+LF x penalty interaction,2026112008,-0.00075521574774777
+LF x penalty interaction,2026112009,-0.03203603846650646
+LF x penalty interaction,2026112010,0.04653608761505064
+LF x penalty interaction,2026112011,0.01989498801078715
+LF x penalty interaction,2026112012,-0.08754089265945403
+LF x penalty interaction,2026112013,0.06600953637078119
+LF x penalty interaction,2026112014,-0.027348086603151175
+LF x penalty interaction,2026112015,0.02777117977117534
+LF x penalty interaction,2026112016,0.0031316533648486355
+LF x penalty interaction,2026112017,0.024226913104368974
+LF x penalty interaction,2026112018,0.08557030470852592
+LF x penalty interaction,2026112019,-0.11279690126058518
+LF x penalty interaction,2026112020,0.025824652123664138
+raw LF minus HF with penalty,2026112001,-0.037265446480181395
+raw LF minus HF with penalty,2026112002,0.01088998558119112
+raw LF minus HF with penalty,2026112003,0.07593077293405198
+raw LF minus HF with penalty,2026112004,0.0034140922598734635
+raw LF minus HF with penalty,2026112005,0.009614663143650767
+raw LF minus HF with penalty,2026112006,-0.024634095355657276
+raw LF minus HF with penalty,2026112007,-0.036101038553923034
+raw LF minus HF with penalty,2026112008,0.004152269744961072
+raw LF minus HF with penalty,2026112009,0.0004590099035480244
+raw LF minus HF with penalty,2026112010,0.033374044862590276
+raw LF minus HF with penalty,2026112011,-0.003453964367813589
+raw LF minus HF with penalty,2026112012,0.00041782556265708426
+raw LF minus HF with penalty,2026112013,0.06328650296142853
+raw LF minus HF with penalty,2026112014,-0.015856694742527447
+raw LF minus HF with penalty,2026112015,0.023109915195489952
+raw LF minus HF with penalty,2026112016,-0.05794930293118049
+raw LF minus HF with penalty,2026112017,0.02483568244973721
+raw LF minus HF with penalty,2026112018,-0.007115541975666759
+raw LF minus HF with penalty,2026112019,-0.05014453040821347
+raw LF minus HF with penalty,2026112020,0.0034246948536386518
+corrected minus raw with penalty,2026112001,-0.005736537037564569
+corrected minus raw with penalty,2026112002,0.011872274851532395
+corrected minus raw with penalty,2026112003,-0.05917803494831979
+corrected minus raw with penalty,2026112004,-0.021947408007322512
+corrected minus raw with penalty,2026112005,-0.051865451361271686
+corrected minus raw with penalty,2026112006,0.00663972451173242
+corrected minus raw with penalty,2026112007,0.034193945868325235
+corrected minus raw with penalty,2026112008,-0.006041125951109116
+corrected minus raw with penalty,2026112009,-0.03783871415416865
+corrected minus raw with penalty,2026112010,0.02659480253477764
+corrected minus raw with penalty,2026112011,0.017188239879299697
+corrected minus raw with penalty,2026112012,-0.06498250031561459
+corrected minus raw with penalty,2026112013,-0.04749865063512709
+corrected minus raw with penalty,2026112014,-0.01658596744896884
+corrected minus raw with penalty,2026112015,-0.011906615225417541
+corrected minus raw with penalty,2026112016,0.0017320556693919582
+corrected minus raw with penalty,2026112017,-0.0007590924378326619
+corrected minus raw with penalty,2026112018,0.06183311615948274
+corrected minus raw with penalty,2026112019,-0.02091825212966396
+corrected minus raw with penalty,2026112020,-0.012069458069057536
+full covariance minus plug-in with penalty,2026112001,0.009233161454831815
+full covariance minus plug-in with penalty,2026112002,0.042965234959123216
+full covariance minus plug-in with penalty,2026112003,0.0008664519524571382
+full covariance minus plug-in with penalty,2026112004,-0.016279957340368405
+full covariance minus plug-in with penalty,2026112005,0.015898225934531204
+full covariance minus plug-in with penalty,2026112006,0.030141641206643713
+full covariance minus plug-in with penalty,2026112007,-0.0231941676166035
+full covariance minus plug-in with penalty,2026112008,0.02154942067731254
+full covariance minus plug-in with penalty,2026112009,-0.011580687165776878
+full covariance minus plug-in with penalty,2026112010,0.0031291931320731187
+full covariance minus plug-in with penalty,2026112011,0.020254701534621652
+full covariance minus plug-in with penalty,2026112012,0.06508439198018184
+full covariance minus plug-in with penalty,2026112013,-0.0034860291649215364
+full covariance minus plug-in with penalty,2026112014,0.023172123404777506
+full covariance minus plug-in with penalty,2026112015,-0.044911417064619395
+full covariance minus plug-in with penalty,2026112016,0.013132883653396207
+full covariance minus plug-in with penalty,2026112017,-0.002061963784464868
+full covariance minus plug-in with penalty,2026112018,-0.043886082750535294
+full covariance minus plug-in with penalty,2026112019,0.0038800667616534223
+full covariance minus plug-in with penalty,2026112020,0.01569656361226473

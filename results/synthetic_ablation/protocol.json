@@ -1,0 +1,125 @@
+{
+  "experiment": "BBOT PEI ablation, Section 4.2",
+  "methods": [
+    "BBOT-HF",
+    "BBOT-mean",
+    "BBOT",
+    "BBOT-mean-PEI",
+    "BBOT-PEI"
+  ],
+  "mode": "formal",
+  "cases": {
+    "Ackley-20": [
+      20,
+      -32.768,
+      32.768,
+      0.0
+    ],
+    "Rastrigin-20": [
+      20,
+      -5.12,
+      5.12,
+      0.0
+    ]
+  },
+  "initial_hf": 32,
+  "hf_budget": 672,
+  "batch": 32,
+  "fidelity_slots_per_run": 32,
+  "hf_cost": 1,
+  "lf_cost": 0.1,
+  "lf_budget": 672,
+  "optimizer_seeds": [
+    2026112001,
+    2026112002,
+    2026112003,
+    2026112004,
+    2026112005,
+    2026112006,
+    2026112007,
+    2026112008,
+    2026112009,
+    2026112010,
+    2026112011,
+    2026112012,
+    2026112013,
+    2026112014,
+    2026112015,
+    2026112016,
+    2026112017,
+    2026112018,
+    2026112019,
+    2026112020
+  ],
+  "lf_bias_levels": [
+    0.25,
+    1.0
+  ],
+  "trust_region": {
+    "failure_rule": "ceil(max(4/q, dimension/q))",
+    "successes_before_doubling": 3,
+    "initial_length": 0.8,
+    "min_length": 0.0078125,
+    "max_length": 1.6,
+    "relative_improvement_tolerance": 0.001
+  },
+  "pei": {
+    "methods": [
+      "BBOT-PEI",
+      "BBOT-mean-PEI"
+    ],
+    "score": "updated EI multiplied by a Gaussian position penalty for each pending point",
+    "scale": "fitted main GP ARD length scales, frozen within the batch"
+  },
+  "reference": {
+    "n": 2048,
+    "seed": 2401,
+    "by_case": {
+      "Ackley-20": {
+        "hf_sd": 0.25763969023420935,
+        "lf_agreement": {
+          "0.25": {
+            "pearson": 0.9811097322367972,
+            "spearman": 0.9760035316989797,
+            "bias_rmse_in_hf_sd": 0.19701399449818627
+          },
+          "1.0": {
+            "pearson": 0.784414474142516,
+            "spearman": 0.7347152606464055,
+            "bias_rmse_in_hf_sd": 0.7880559779927451
+          }
+        }
+      },
+      "Rastrigin-20": {
+        "hf_sd": 46.298021180126426,
+        "lf_agreement": {
+          "0.25": {
+            "pearson": 0.9810381950103834,
+            "spearman": 0.9792069198349226,
+            "bias_rmse_in_hf_sd": 0.19701399449818632
+          },
+          "1.0": {
+            "pearson": 0.7819563905511779,
+            "spearman": 0.7561242473943228,
+            "bias_rmse_in_hf_sd": 0.7880559779927453
+          }
+        }
+      }
+    }
+  },
+  "blas_threads_per_process": 1,
+  "versions": {
+    "numpy": "1.26.4",
+    "scipy": "1.13.1"
+  },
+  "source_sha256": {
+    "gp.py": "99ef464366a16f446b627afb6c3c0616e1b5a99cd14a13c03ebae1ea91b38980",
+    "matern_gp.py": "1a707dd2cd8fb539c5d23c4f1ca8180f66db2f1fd0f7d0a100a4cec26b52c038",
+    "run_experiment.py": "2357d24691d30b27bc5e697157c15ae410d50b772d03d4afb0a9868e0862dbd6",
+    "solver_utils.py": "01fa1bf76bb3b9a943e96b7054b2ccc4bb926e73e3a26e3f4ca07eb3e054b2fd",
+    "synthetic_core.py": "c54585e632ba33ab966c8a1790b2d933518ddc5d038fdefb91e29febf1e59e5c",
+    "turbo_lf_core.py": "56073b44ab500c0e6a78804aea52c330fc3ca402a16572a72b5e501cd0ea85ca",
+    "turbo_lf_efficient.py": "75f4abbb93de2f9e8f283282abf5cdd8079cba5c923768a803666f72bfdf03df",
+    "turbo_lf_fullcov_update.py": "9c067bbcea84f626337fc0039f8d6531c61acec60d6c864c829e6bb0e1eca2e8"
+  }
+}

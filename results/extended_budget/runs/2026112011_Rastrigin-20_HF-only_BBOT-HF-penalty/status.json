@@ -1,0 +1,14 @@
+{
+  "stage": "restart",
+  "step": 31,
+  "hf": 1024,
+  "lf": 0,
+  "charged_cost": 1024.0,
+  "best_hf": 115.4363410487615,
+  "simple_regret": 115.4363410487615,
+  "active_hf": 32,
+  "trust_region": 0.8,
+  "elapsed_s": 103.95655409999523,
+  "status": "running",
+  "budget": 1024
+}

@@ -1,0 +1,9 @@
+﻿Variant comparison,Mean NRMSE difference,95% CI
+Position penalty,,
+BBOT-PM-penalty - BBOT-PM,-0.03334,"[-0.05032, -0.01577]"
+BBOT - BBOT-cLF,-0.02705,"[-0.04324, -0.00918]"
+LF feedback,,
+BBOT-cLF - BBOT-PM,-0.01514,"[-0.02898, -0.00162]"
+BBOT - BBOT-PM-penalty,-0.00884,"[-0.02480, 0.00708]"
+Discrepancy correction,,
+BBOT - BBOT-raw-penalty,-0.00986,"[-0.02368, 0.00376]"

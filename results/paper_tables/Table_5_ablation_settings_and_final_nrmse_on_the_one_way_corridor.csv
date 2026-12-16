@@ -1,0 +1,6 @@
+﻿Variant,Within-batch feedback,Position penalty,"Final NRMSE, mean (median) ?",Reached 0.070 ?
+BBOT-PM,GP posterior mean,No,0.10428 (0.10789),3/20
+BBOT-cLF,Corrected LF response,No,0.08914 (0.09636),7/20
+BBOT-PM-penalty,GP posterior mean,Yes,0.07093 (0.07176),10/20
+BBOT-raw-penalty,Raw LF response,Yes,0.07195 (0.07185),9/20
+BBOT,Corrected LF response,Yes,0.06209 (0.05750),16/20

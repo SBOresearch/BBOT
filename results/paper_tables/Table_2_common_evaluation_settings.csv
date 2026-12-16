@@ -1,0 +1,6 @@
+﻿Setting,Synthetic benchmarks,One-way corridor,Freeway junction
+Initial HF evaluations,32,20,30
+Total HF evaluations per run,672,320,830
+LF cap for multi-fidelity methods,672,320,830
+Default batch size,32,32,32
+Matched optimizer seeds,20,20,20

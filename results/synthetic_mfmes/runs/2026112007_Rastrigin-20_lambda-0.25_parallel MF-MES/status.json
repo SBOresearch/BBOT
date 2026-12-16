@@ -1,0 +1,14 @@
+{
+  "stage": "evaluation_event",
+  "step": 150,
+  "hf": 672,
+  "lf": 672,
+  "best_hf": 220.050672220643,
+  "simple_regret": 220.050672220643,
+  "charged_cost": 739.2,
+  "elapsed_s": 239.54059490002692,
+  "virtual_time_ticks": 223,
+  "trust_region": null,
+  "status": "complete",
+  "budget": 672
+}

@@ -24,7 +24,7 @@ def main():
     parser.add_argument("args", nargs=argparse.REMAINDER, help="Options passed to the selected runner.")
     options = parser.parse_args()
     if options.experiment == "figures":
-        return run_script("synthetic/figures/plot_figures.py", options.args or ["2", "3", "10"])
+        return run_script("code/figures/plot_figures.py", options.args or ["2", "3", "10"])
     runner, profile = EXPERIMENTS[options.experiment]
     return run_script(runner, options.args, profile)
 

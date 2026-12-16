@@ -1,0 +1,7 @@
+﻿Network,Time (min),Mean difference,95% CI,BBOT reached ?,TuRBO-TS reached ?
+One-way corridor,2,-0.0287,"[-0.0505, -0.0085]",2/20,1/20
+One-way corridor,4,-0.0179,"[-0.0342, -0.0015]",10/20,8/20
+One-way corridor,5,-0.0204,"[-0.0362, -0.0053]",12/20,10/20
+Freeway junction,10,-0.0117,"[-0.0183, -0.0046]",0/20,0/20
+Freeway junction,20,-0.0069,"[-0.0102, -0.0035]",10/20,4/20
+Freeway junction,25,-0.0073,"[-0.0099, -0.0047]",19/20,9/20

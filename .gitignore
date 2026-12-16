@@ -19,3 +19,8 @@ sumo_tmp/
 .DS_Store
 Thumbs.db
 .env
+
+# Regenerated paper artwork
+/code/figures/pdf/
+/code/figures/svg/
+/code/figures/qa/

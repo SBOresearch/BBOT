@@ -1,0 +1,335 @@
+{
+  "experiment": "BBOT v29 Sections 4.3\u20134.5",
+  "mode": "formal",
+  "simulators": [
+    "Eclipse SUMO sumo Version 1.12.0",
+    "Eclipse SUMO od2trips Version 1.12.0"
+  ],
+  "sumo_seed": 0,
+  "seeds": [
+    2026112001,
+    2026112002,
+    2026112003,
+    2026112004,
+    2026112005,
+    2026112006,
+    2026112007,
+    2026112008,
+    2026112009,
+    2026112010,
+    2026112011,
+    2026112012,
+    2026112013,
+    2026112014,
+    2026112015,
+    2026112016,
+    2026112017,
+    2026112018,
+    2026112019,
+    2026112020
+  ],
+  "cases": {
+    "1ramp": [
+      10,
+      110
+    ],
+    "2corridor": [
+      20,
+      320
+    ],
+    "3junction": [
+      30,
+      830
+    ]
+  },
+  "offline_seed": 2402,
+  "offline_n": 128,
+  "settings": {
+    "4.3": [
+      {
+        "case": "1ramp",
+        "method": "BBOT",
+        "q": 32,
+        "lf": "standard"
+      },
+      {
+        "case": "1ramp",
+        "method": "KB",
+        "q": 32,
+        "lf": "standard"
+      },
+      {
+        "case": "1ramp",
+        "method": "CL-min",
+        "q": 32,
+        "lf": "standard"
+      },
+      {
+        "case": "1ramp",
+        "method": "CL-max",
+        "q": 32,
+        "lf": "standard"
+      },
+      {
+        "case": "1ramp",
+        "method": "Vanilla BO",
+        "q": 32,
+        "lf": "standard"
+      },
+      {
+        "case": "1ramp",
+        "method": "Random Search",
+        "q": 32,
+        "lf": "standard"
+      },
+      {
+        "case": "1ramp",
+        "method": "SAASBO",
+        "q": 32,
+        "lf": "standard"
+      },
+      {
+        "case": "1ramp",
+        "method": "TuRBO-TS",
+        "q": 32,
+        "lf": "standard"
+      },
+      {
+        "case": "1ramp",
+        "method": "parallel MF-MES",
+        "q": 32,
+        "lf": "standard"
+      },
+      {
+        "case": "2corridor",
+        "method": "BBOT",
+        "q": 32,
+        "lf": "standard"
+      },
+      {
+        "case": "2corridor",
+        "method": "KB",
+        "q": 32,
+        "lf": "standard"
+      },
+      {
+        "case": "2corridor",
+        "method": "CL-min",
+        "q": 32,
+        "lf": "standard"
+      },
+      {
+        "case": "2corridor",
+        "method": "CL-max",
+        "q": 32,
+        "lf": "standard"
+      },
+      {
+        "case": "2corridor",
+        "method": "Vanilla BO",
+        "q": 32,
+        "lf": "standard"
+      },
+      {
+        "case": "2corridor",
+        "method": "Random Search",
+        "q": 32,
+        "lf": "standard"
+      },
+      {
+        "case": "2corridor",
+        "method": "SAASBO",
+        "q": 32,
+        "lf": "standard"
+      },
+      {
+        "case": "2corridor",
+        "method": "TuRBO-TS",
+        "q": 32,
+        "lf": "standard"
+      },
+      {
+        "case": "2corridor",
+        "method": "parallel MF-MES",
+        "q": 32,
+        "lf": "standard"
+      },
+      {
+        "case": "3junction",
+        "method": "BBOT",
+        "q": 32,
+        "lf": "standard"
+      },
+      {
+        "case": "3junction",
+        "method": "KB",
+        "q": 32,
+        "lf": "standard"
+      },
+      {
+        "case": "3junction",
+        "method": "CL-min",
+        "q": 32,
+        "lf": "standard"
+      },
+      {
+        "case": "3junction",
+        "method": "CL-max",
+        "q": 32,
+        "lf": "standard"
+      },
+      {
+        "case": "3junction",
+        "method": "Vanilla BO",
+        "q": 32,
+        "lf": "standard"
+      },
+      {
+        "case": "3junction",
+        "method": "Random Search",
+        "q": 32,
+        "lf": "standard"
+      },
+      {
+        "case": "3junction",
+        "method": "SAASBO",
+        "q": 32,
+        "lf": "standard"
+      },
+      {
+        "case": "3junction",
+        "method": "TuRBO-TS",
+        "q": 32,
+        "lf": "standard"
+      },
+      {
+        "case": "3junction",
+        "method": "parallel MF-MES",
+        "q": 32,
+        "lf": "standard"
+      }
+    ],
+    "4.4": [
+      {
+        "case": "2corridor",
+        "method": "BBOT",
+        "q": 32,
+        "lf": "standard"
+      },
+      {
+        "case": "2corridor",
+        "method": "BBOT-HF",
+        "q": 32,
+        "lf": "standard"
+      },
+      {
+        "case": "2corridor",
+        "method": "BBOT-mean",
+        "q": 32,
+        "lf": "standard"
+      },
+      {
+        "case": "2corridor",
+        "method": "BBOT-mean-variance",
+        "q": 32,
+        "lf": "standard"
+      }
+    ],
+    "4.5": [
+      {
+        "case": "2corridor",
+        "method": "BBOT",
+        "q": 2,
+        "lf": "standard"
+      },
+      {
+        "case": "2corridor",
+        "method": "BBOT",
+        "q": 4,
+        "lf": "standard"
+      },
+      {
+        "case": "2corridor",
+        "method": "BBOT",
+        "q": 8,
+        "lf": "standard"
+      },
+      {
+        "case": "2corridor",
+        "method": "BBOT",
+        "q": 16,
+        "lf": "standard"
+      },
+      {
+        "case": "2corridor",
+        "method": "BBOT",
+        "q": 32,
+        "lf": "standard"
+      },
+      {
+        "case": "2corridor",
+        "method": "BBOT",
+        "q": 32,
+        "lf": "jam75"
+      },
+      {
+        "case": "2corridor",
+        "method": "BBOT",
+        "q": 32,
+        "lf": "unbounded"
+      }
+    ]
+  },
+  "versions": {
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "torch": "2.8.0+cpu",
+    "botorch": "0.10.0",
+    "gpytorch": "1.11",
+    "pyro-ppl": "1.9.1",
+    "pandas": "2.3.1"
+  },
+  "source_sha256": {
+    "dynamic_queue_lf.py": "f500a6a5efec98684b61c929992fbae7807f6b26673892aab67f84269611030e",
+    "experiment_io.py": "a7171dd19f92e7930ca62a26ee3078d4fb2edcfa58f842adcf0c17bc72841a47",
+    "gp.py": "f0d268fcddfc1af605322d9454df959793d138028d0e95c6571f3edc20867dea",
+    "matern_gp.py": "1a707dd2cd8fb539c5d23c4f1ca8180f66db2f1fd0f7d0a100a4cec26b52c038",
+    "run_io.py": "4b1bea7dbb78df173bc1397bd0ead5d434d89f633c156cff588d5b9c3810d8b5",
+    "run_sections.py": "f19e645e53092497f43b0330583fd72396c00ad8932b0b0ecfc993840d9b011d",
+    "solver_utils.py": "01fa1bf76bb3b9a943e96b7054b2ccc4bb926e73e3a26e3f4ca07eb3e054b2fd",
+    "table5_botorch_baselines.py": "ec800a89acd1eb1139ad0d5be6bb41af85917c9588f70369b41065189e875380",
+    "third_party/BO4Mob-main/config/sim_setup_network_1ramp.json": "4b157362730ff073317c1cdf050817777c97c003580ba824cfa1ac1bf30fb224",
+    "third_party/BO4Mob-main/config/sim_setup_network_2corridor.json": "9521fec94372aeeb210be520915f71981852e658cd61c2b724c44163d7cae503",
+    "third_party/BO4Mob-main/config/sim_setup_network_3junction.json": "550af8c5633417f13121ae292227ac0bce16620cedb176537e992306cdc8f45c",
+    "third_party/BO4Mob-main/LICENSE": "0a1dcbf5fd3ef2c224226b4816d5a1b7c3a05e1f68c82c85b45fa3abe7cf2249",
+    "third_party/BO4Mob-main/network/network_1ramp/additional.xml": "119740c3eecb434cd21def8609af25a60ac4a706594fbdde60685af4d57861d8",
+    "third_party/BO4Mob-main/network/network_1ramp/net.xml": "ce563b17e68272c56534f4acd4d4001a7b75daedceb4643cd2ec3de7322b01a3",
+    "third_party/BO4Mob-main/network/network_1ramp/od.xml": "28cdd9a883e01296832d9c15b3236838772078c42cf9ac6a38aae3b70d65e330",
+    "third_party/BO4Mob-main/network/network_1ramp/routes_single.csv": "27c469d6b9b144731c382bf41654cffbd325a46bdc23eef511718039db51238f",
+    "third_party/BO4Mob-main/network/network_1ramp/taz.xml": "6ab3ccbedd1b6e36a786a332c290099a240176aaa2b66f76c773f99af06ae296",
+    "third_party/BO4Mob-main/network/network_2corridor/additional.xml": "1d2ea2f81e3e5058ef78a588f4b92b0a64e9bfc397548696bf1bfd248b284ced",
+    "third_party/BO4Mob-main/network/network_2corridor/net.xml": "72ac5fec2717c06d700513b8dcfc4f3244caac0e9b2cc437f0ddc0944126119e",
+    "third_party/BO4Mob-main/network/network_2corridor/od.xml": "f6343fce4b7a9c51266ba14d1ba7f90b3d5d99096081c84dca0eea9b2622c354",
+    "third_party/BO4Mob-main/network/network_2corridor/routes_single.csv": "f6c00bdfc5751b8ab41ef0f5989bdf1f3e0e930a94cf347b036e0417ccb230af",
+    "third_party/BO4Mob-main/network/network_2corridor/taz.xml": "6c0ec4dbfe3b9f6952ad4890a90a1f9c8ea2a47494e97c8a402c04381644c0ff",
+    "third_party/BO4Mob-main/network/network_3junction/additional.xml": "119740c3eecb434cd21def8609af25a60ac4a706594fbdde60685af4d57861d8",
+    "third_party/BO4Mob-main/network/network_3junction/net.xml": "b7d446ba4bdd84da646f1064ad2d63c3f94b3c658065142913e885e041d7b666",
+    "third_party/BO4Mob-main/network/network_3junction/od.xml": "2a2d39edd9710caceab73ae2458a75049166819f6796bddb45bcfc51fdb8398f",
+    "third_party/BO4Mob-main/network/network_3junction/routes_single.csv": "55db2e057daa41a883292463e619ac686fbcf068ed3ec73dcc45d43666987521",
+    "third_party/BO4Mob-main/network/network_3junction/taz.xml": "d46bd8ea752e5a4fef2e9439ef1830f75d3bf1d552c60eb887ca5d60ddb516e3",
+    "third_party/BO4Mob-main/od_for_single_run/od_1ramp.csv": "5aa6607d7e34cfd712c4addb375248b8c25354057686505923965d5022b70469",
+    "third_party/BO4Mob-main/od_for_single_run/od_2corridor.csv": "32855b5e7b6bc05ec2caecccfd9b5b70c3324777be8600bb58405f1672ae08af",
+    "third_party/BO4Mob-main/od_for_single_run/od_3junction.csv": "0aaf3e86fc35816bb2f80358ee2c55cc21b7291a56b5d60717505462eb6865ab",
+    "third_party/BO4Mob-main/sensor_data/221014/gt_edge_data_1ramp_221014_08-09.csv": "353e53b4054da926210daa5c866bf6e1b74e8afd08a78bda385918c3112e4db6",
+    "third_party/BO4Mob-main/sensor_data/221014/gt_edge_data_2corridor_221014_08-09.csv": "76229f3e500caaf84cade8ca8d56c93f75923a77811a03735fe5bca6fa80e669",
+    "third_party/BO4Mob-main/sensor_data/221014/gt_edge_data_3junction_221014_08-09.csv": "bff1076bee4548f220aec84c6934797b2556e4b675fc2d3ce1c13593404de30f",
+    "third_party/BO4Mob-main/src/simulation/data_loader.py": "9a600e0241dee59ab963a0cd1fa4e43569c0a25290f5bb0a91d63f47c8f8e738",
+    "third_party/BO4Mob-main/src/simulation/sumo_runner.py": "20f50fa7435dddfecdbf95210464e488e72f4e3739a3e19667085474d9168cba",
+    "traffic.py": "5184101cbcdfaf91e1dc5e15f904bd2abec8f259a906d6fe183adbbaa0b79468",
+    "traffic_mfmes.py": "63cdfad95d7e08a0443b04a84ea11c180cc35bdbfc18bdaefe421fc18b2f37e3",
+    "traffic_reports.py": "a0bdc8849e3a300a577b3f8e077202aee0f2e2d0d70284e1ad04febf3741830c",
+    "traffic_search.py": "5658757d4eb9e41bef03b969488a9cf316baf6de09332b74d5838d43c90dee4a",
+    "turbo_lf_core.py": "66ff63615a0119211db1d5befc4b04e1572eba84e3986c7b9da5a0f8a3971098",
+    "turbo_lf_efficient.py": "75f4abbb93de2f9e8f283282abf5cdd8079cba5c923768a803666f72bfdf03df"
+  }
+}

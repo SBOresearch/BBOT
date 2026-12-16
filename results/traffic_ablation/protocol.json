@@ -1,0 +1,91 @@
+{
+  "experiment": "2corridor supplementary ablation",
+  "mode": "formal",
+  "simulators": [
+    "Eclipse SUMO sumo Version 1.12.0",
+    "Eclipse SUMO od2trips Version 1.12.0"
+  ],
+  "sumo_seed": 0,
+  "seeds": [
+    2026112001,
+    2026112002,
+    2026112003,
+    2026112004,
+    2026112005,
+    2026112006,
+    2026112007,
+    2026112008,
+    2026112009,
+    2026112010,
+    2026112011,
+    2026112012,
+    2026112013,
+    2026112014,
+    2026112015,
+    2026112016,
+    2026112017,
+    2026112018,
+    2026112019,
+    2026112020
+  ],
+  "cases": {
+    "2corridor": [
+      20,
+      320
+    ]
+  },
+  "offline_evaluations": 0,
+  "settings": {
+    "ablation": [
+      {
+        "case": "2corridor",
+        "method": "BBOT-HF-penalty",
+        "q": 32,
+        "lf": "standard"
+      },
+      {
+        "case": "2corridor",
+        "method": "BBOT-raw-penalty",
+        "q": 32,
+        "lf": "standard"
+      },
+      {
+        "case": "2corridor",
+        "method": "BBOT-cov-penalty",
+        "q": 32,
+        "lf": "standard"
+      }
+    ]
+  },
+  "versions": {
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "pandas": "2.3.1"
+  },
+  "source_sha256": {
+    "dynamic_queue_lf.py": "f500a6a5efec98684b61c929992fbae7807f6b26673892aab67f84269611030e",
+    "experiment_io.py": "a7171dd19f92e7930ca62a26ee3078d4fb2edcfa58f842adcf0c17bc72841a47",
+    "gp.py": "f0d268fcddfc1af605322d9454df959793d138028d0e95c6571f3edc20867dea",
+    "matern_gp.py": "1a707dd2cd8fb539c5d23c4f1ca8180f66db2f1fd0f7d0a100a4cec26b52c038",
+    "paired.py": "0ea4810a92d67e792cc2221ae6a9c2572015791b51846726c652db5af07e4558",
+    "reference_2corridor.csv": "c791cdd46cc1f997dcc8a3044f80c87ff6c5d43bf2f473c6f4fb54d3dabbc37d",
+    "run_ablation.py": "a5707547874ed9222f0a62c0f58e1cb14b7ec47ca396db93cfc8b58ac3a5f139",
+    "run_io.py": "4b1bea7dbb78df173bc1397bd0ead5d434d89f633c156cff588d5b9c3810d8b5",
+    "solver_utils.py": "01fa1bf76bb3b9a943e96b7054b2ccc4bb926e73e3a26e3f4ca07eb3e054b2fd",
+    "third_party/BO4Mob-main/config/sim_setup_network_2corridor.json": "9521fec94372aeeb210be520915f71981852e658cd61c2b724c44163d7cae503",
+    "third_party/BO4Mob-main/LICENSE": "0a1dcbf5fd3ef2c224226b4816d5a1b7c3a05e1f68c82c85b45fa3abe7cf2249",
+    "third_party/BO4Mob-main/network/network_2corridor/additional.xml": "1d2ea2f81e3e5058ef78a588f4b92b0a64e9bfc397548696bf1bfd248b284ced",
+    "third_party/BO4Mob-main/network/network_2corridor/net.xml": "72ac5fec2717c06d700513b8dcfc4f3244caac0e9b2cc437f0ddc0944126119e",
+    "third_party/BO4Mob-main/network/network_2corridor/od.xml": "f6343fce4b7a9c51266ba14d1ba7f90b3d5d99096081c84dca0eea9b2622c354",
+    "third_party/BO4Mob-main/network/network_2corridor/routes_single.csv": "f6c00bdfc5751b8ab41ef0f5989bdf1f3e0e930a94cf347b036e0417ccb230af",
+    "third_party/BO4Mob-main/network/network_2corridor/taz.xml": "6c0ec4dbfe3b9f6952ad4890a90a1f9c8ea2a47494e97c8a402c04381644c0ff",
+    "third_party/BO4Mob-main/od_for_single_run/od_2corridor.csv": "32855b5e7b6bc05ec2caecccfd9b5b70c3324777be8600bb58405f1672ae08af",
+    "third_party/BO4Mob-main/sensor_data/221014/gt_edge_data_2corridor_221014_08-09.csv": "76229f3e500caaf84cade8ca8d56c93f75923a77811a03735fe5bca6fa80e669",
+    "third_party/BO4Mob-main/src/simulation/data_loader.py": "9a600e0241dee59ab963a0cd1fa4e43569c0a25290f5bb0a91d63f47c8f8e738",
+    "third_party/BO4Mob-main/src/simulation/sumo_runner.py": "20f50fa7435dddfecdbf95210464e488e72f4e3739a3e19667085474d9168cba",
+    "traffic.py": "f1bdfddc13f233b083128b5cb91b45781d1bf5bb2f6723be5d3fc325d23612aa",
+    "traffic_search.py": "b48d3363db7542c8a5afdc025960dd931cad8ad26b3735110699b93ab7b5c1de",
+    "turbo_lf_core.py": "66ff63615a0119211db1d5befc4b04e1572eba84e3986c7b9da5a0f8a3971098",
+    "turbo_lf_efficient.py": "75f4abbb93de2f9e8f283282abf5cdd8079cba5c923768a803666f72bfdf03df"
+  }
+}

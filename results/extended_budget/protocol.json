@@ -1,0 +1,204 @@
+{
+  "hf_budget": 1024,
+  "batch": 32,
+  "initial_hf": 32,
+  "case": "Rastrigin-20",
+  "jobs": [
+    [
+      2026112001,
+      "BBOT"
+    ],
+    [
+      2026112001,
+      "BBOT-HF-penalty"
+    ],
+    [
+      2026112002,
+      "BBOT"
+    ],
+    [
+      2026112002,
+      "BBOT-HF-penalty"
+    ],
+    [
+      2026112003,
+      "BBOT"
+    ],
+    [
+      2026112003,
+      "BBOT-HF-penalty"
+    ],
+    [
+      2026112004,
+      "BBOT"
+    ],
+    [
+      2026112004,
+      "BBOT-HF-penalty"
+    ],
+    [
+      2026112005,
+      "BBOT"
+    ],
+    [
+      2026112005,
+      "BBOT-HF-penalty"
+    ],
+    [
+      2026112006,
+      "BBOT"
+    ],
+    [
+      2026112006,
+      "BBOT-HF-penalty"
+    ],
+    [
+      2026112007,
+      "BBOT"
+    ],
+    [
+      2026112007,
+      "BBOT-HF-penalty"
+    ],
+    [
+      2026112008,
+      "BBOT"
+    ],
+    [
+      2026112008,
+      "BBOT-HF-penalty"
+    ],
+    [
+      2026112009,
+      "BBOT"
+    ],
+    [
+      2026112009,
+      "BBOT-HF-penalty"
+    ],
+    [
+      2026112010,
+      "BBOT"
+    ],
+    [
+      2026112010,
+      "BBOT-HF-penalty"
+    ],
+    [
+      2026112011,
+      "BBOT"
+    ],
+    [
+      2026112011,
+      "BBOT-HF-penalty"
+    ],
+    [
+      2026112012,
+      "BBOT"
+    ],
+    [
+      2026112012,
+      "BBOT-HF-penalty"
+    ],
+    [
+      2026112013,
+      "BBOT"
+    ],
+    [
+      2026112013,
+      "BBOT-HF-penalty"
+    ],
+    [
+      2026112014,
+      "BBOT"
+    ],
+    [
+      2026112014,
+      "BBOT-HF-penalty"
+    ],
+    [
+      2026112015,
+      "BBOT"
+    ],
+    [
+      2026112015,
+      "BBOT-HF-penalty"
+    ],
+    [
+      2026112016,
+      "BBOT"
+    ],
+    [
+      2026112016,
+      "BBOT-HF-penalty"
+    ],
+    [
+      2026112017,
+      "BBOT"
+    ],
+    [
+      2026112017,
+      "BBOT-HF-penalty"
+    ],
+    [
+      2026112018,
+      "BBOT"
+    ],
+    [
+      2026112018,
+      "BBOT-HF-penalty"
+    ],
+    [
+      2026112019,
+      "BBOT"
+    ],
+    [
+      2026112019,
+      "BBOT-HF-penalty"
+    ],
+    [
+      2026112020,
+      "BBOT"
+    ],
+    [
+      2026112020,
+      "BBOT-HF-penalty"
+    ]
+  ],
+  "spearman": 0.7561242473943228,
+  "fixed_hf": [
+    500,
+    672,
+    768,
+    1024
+  ],
+  "fixed_cost": [
+    500,
+    672,
+    768,
+    1024
+  ],
+  "ratios": [
+    0.025,
+    0.05,
+    0.075,
+    0.1
+  ],
+  "versions": {
+    "numpy": "1.26.4",
+    "scipy": "1.13.1"
+  },
+  "sha256": {
+    "starting_checkpoints.zip": "901992959471bbd035520fde59a33736ba119c71d5b9059090d83fec270f3e21",
+    "benchmarks.py": "c3bbe19b9beb90401a4730e5cb98db7e9a181f89cac33a6f529939fd0b198a2e",
+    "figure2_core.py": "c54585e632ba33ab966c8a1790b2d933518ddc5d038fdefb91e29febf1e59e5c",
+    "gp.py": "99ef464366a16f446b627afb6c3c0616e1b5a99cd14a13c03ebae1ea91b38980",
+    "grid_core.py": "c1141104529c35cd43a060a61d9b56bcdc047a6c032a74a9bdf93dd2e316880b",
+    "matern_gp.py": "1a707dd2cd8fb539c5d23c4f1ca8180f66db2f1fd0f7d0a100a4cec26b52c038",
+    "run_experiment.py": "927e0fafcfa5d1921798b86f641cd0b22f6fe297195abe762254f86a39e12bf4",
+    "solver_utils.py": "01fa1bf76bb3b9a943e96b7054b2ccc4bb926e73e3a26e3f4ca07eb3e054b2fd",
+    "turbo_lf_core.py": "56073b44ab500c0e6a78804aea52c330fc3ca402a16572a72b5e501cd0ea85ca",
+    "turbo_lf_efficient.py": "75f4abbb93de2f9e8f283282abf5cdd8079cba5c923768a803666f72bfdf03df",
+    "turbo_lf_fullcov_update.py": "9c067bbcea84f626337fc0039f8d6531c61acec60d6c864c829e6bb0e1eca2e8"
+  }
+}

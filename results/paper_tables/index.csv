@@ -1,0 +1,12 @@
+﻿paper_table,caption,file,tex_label,pdf_page
+1,Main notation,Table_1_main_notation.csv,tab:1,4
+2,Common evaluation settings,Table_2_common_evaluation_settings.csv,tab:3,15
+3,Final simple regret after 672 HF evaluations,Table_3_final_simple_regret_after_672_hf_evaluations.csv,tab:5,17
+4,"Final NRMSE, elapsed time and target attainment on the two BO4Mob networks",Table_4_final_nrmse_elapsed_time_and_target_attainment_on_the_two_bo4mob_networks.csv,tab:6,19
+5,Ablation settings and final NRMSE on the one-way corridor,Table_5_ablation_settings_and_final_nrmse_on_the_one_way_corridor.csv,tab:7,21
+6,Effect of discrepancy correction on within-batch feedback accuracy across search stages,Table_6_effect_of_discrepancy_correction_on_within_batch_feedback_accuracy_across_search_stages.csv,tab:feedback-stage,23
+A.1,Computational cost of incremental Cholesky updates,Table_A.1_computational_cost_of_incremental_cholesky_updates.csv,tab:cholesky-cost,26
+D.1,Paired comparisons of final simple regret at 672 HF evaluations,Table_D.1_paired_comparisons_of_final_simple_regret_at_672_hf_evaluations.csv,tab:synthetic-final-pairs,30
+D.2,Final paired NRMSE differences on the two BO4Mob networks,Table_D.2_final_paired_nrmse_differences_on_the_two_bo4mob_networks.csv,tab:traffic-paired,30
+D.3,Paired NRMSE and target attainment at common time budgets,Table_D.3_paired_nrmse_and_target_attainment_at_common_time_budgets.csv,tab:common-time,30
+D.4,Paired component comparisons at 320 HF evaluations,Table_D.4_paired_component_comparisons_at_320_hf_evaluations.csv,tab:ablation-pairs,30
