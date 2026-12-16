@@ -1,0 +1,10 @@
+numpy==1.26.4
+scipy==1.13.1
+botorch==0.10.0
+gpytorch==1.11
+linear-operator==0.5.1
+pyro-ppl==1.9.1
+pyro-api==0.1.2
+jaxtyping==0.2.36
+opt-einsum==3.4.0
+torch==2.8.0+cpu
